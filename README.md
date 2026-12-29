@@ -13,15 +13,3 @@ I'm Maciej, a sourcing analyst from Warsaw, Poland. By day I work on operational
 ### Fundamentals
 
 `Python` `SQLite` `Discord bots` `Linux + systemd` `numpy<2`
-
-<details>
-<summary><b>Risk factors</b></summary>
-<br>
-
-- The server's CPU is too old for numpy 2. Management is aware.
-- Side projects may multiply without notice.
-- Past commits are no guarantee of future commits.
-
-</details>
-
-<sub>Nothing here is investment advice.</sub>
